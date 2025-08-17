@@ -1,0 +1,13 @@
+package me.zayedbinhasan.booktrackr;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class BookTrackrApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
